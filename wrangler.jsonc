@@ -1,11 +1,11 @@
 // wrangler.jsonc
 {
   "name": "gestao-pet",
-  "main": "worker/index.ts",
+  "main": "index.ts",
   "compatibility_date": "2025-03-07",
   "compatibility_flags": ["nodejs_compat"],
   // Site (pasta www) servido pelo próprio Worker; o que não for arquivo cai no código da API
-  "assets": { "directory": "./www", "binding": "ASSETS" },
+  "assets": { "directory": ".", "binding": "ASSETS" },
   "d1_databases": [
     {
       "binding": "DB",
