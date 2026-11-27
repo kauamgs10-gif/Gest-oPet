@@ -1,0 +1,17 @@
+// wrangler.jsonc
+{
+  "name": "gestao-pet",
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-03-07",
+  "compatibility_flags": ["nodejs_compat"],
+  // Site (pasta www) servido pelo próprio Worker; o que não for arquivo cai no código da API
+  "assets": { "directory": "./www", "binding": "ASSETS" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "gestao-pet-db",
+      "database_id": "COLE_AQUI_O_ID_DO_BANCO"
+    }
+  ],
+  "observability": { "enabled": true, "head_sampling_rate": 1 }
+}

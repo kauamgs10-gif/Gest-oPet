@@ -1,0 +1,47 @@
+{
+  "name": "gestao-pet",
+  "version": "1.0.0",
+  "description": "Agenda e gestão para pet shop",
+  "main": "electron/main.js",
+  "author": "Gestão Pet",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux",
+    "cf:dev": "wrangler dev",
+    "cf:deploy": "wrangler deploy"
+  },
+  "build": {
+    "appId": "com.gestaopet.app",
+    "productName": "Gestão Pet",
+    "files": [
+      "electron/**",
+      "www/**",
+      "build/**",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/ios": "^6.1.0",
+    "@capacitor/filesystem": "^6.0.0",
+    "@capacitor/share": "^6.0.0"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3",
+    "@capacitor/cli": "^6.1.0",
+    "wrangler": "^4.0.0",
+    "@cloudflare/workers-types": "^4.20250310.0"
+  }
+}
