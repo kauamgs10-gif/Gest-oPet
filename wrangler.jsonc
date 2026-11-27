@@ -9,8 +9,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "gestao-pet-db",
-      "database_id": "COLE_AQUI_O_ID_DO_BANCO"
+      "database_name": "banco-usuarios",
+      "database_id": "53445e77-0ea8-46dd-905d-a3f48635497c"
     }
   ],
   "observability": { "enabled": true, "head_sampling_rate": 1 }
